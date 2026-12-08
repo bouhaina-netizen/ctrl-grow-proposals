@@ -18,7 +18,7 @@ test('bookkeeping splits into the house structure', () => {
 
 test('payroll becomes a computed rule, not a typed price', () => {
   assert.deepEqual(get('Monthly payroll').price_rule,
-    { kind: 'base_plus_per_unit', base: 1500, included_units: 2, rate: 495, unit: 'payslip', runs_per_year: 12 });
+    { kind: 'base_plus_per_unit', base: 1500, included_units: 3, rate: 495, unit: 'payslip', runs_per_year: 12 });
   assert.equal((get('Weekly payroll').price_rule as any).runs_per_year, 52);
 });
 

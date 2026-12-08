@@ -25,7 +25,7 @@ Needs Node 22.6 or later. No dependencies.
 
 ## Open questions for Sam
 
-1. **Payroll.** The library says £15 a run covers the first two employees, then £4.95 a payslip. PROP-0025 used £5.95. The "Eye in the sky" package wording says "£4.95 per payslip, £15 minimum per run", which gives a different price from three employees upwards. Which is right?
+1. ~~Payroll~~ Settled 8 Dec 2026: £15 per pay period covers up to three payslips, then £4.95 per extra payslip, for any pay frequency. The payroll descriptions still say "first two" and need rewording.
 2. **Weekly, fortnightly and four-weekly payroll.** Billed as a monthly equivalent (runs a year × price ÷ 12), or per run?
 3. **Bookkeeping drivers.** Base price and an amount for each driver (till not linked to Xero, each delivery platform, cards or Pleo, each extra bank account, larger supplier list), so it can move from a £50 to £400 range to a computed price.
 4. **Quarterly VAT returns.** £0 in Ignition. Included, or priced per client?

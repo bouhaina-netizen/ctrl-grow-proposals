@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { price, pounds, PricingError, type Rule } from '../src/pricing.ts';
 
 const payroll = (rate: number, runs_per_year?: number): Rule =>
-  ({ kind: 'base_plus_per_unit', base: 1500, included_units: 2, rate, unit: 'payslip', runs_per_year });
+  ({ kind: 'base_plus_per_unit', base: 1500, included_units: 3, rate, unit: 'payslip', runs_per_year });
 
 test('pounds formats British money', () => {
   assert.equal(pounds(14500), '£145');
@@ -12,21 +12,16 @@ test('pounds formats British money', () => {
   assert.equal(pounds(500000), '£5,000');
 });
 
-test('payroll: £15 covers the first two employees', () => {
+test('payroll: £15 per pay period covers up to three payslips, then £4.95 each (Sam, 8 Dec 2026)', () => {
   assert.equal((price(payroll(495), { quantity: 1 }) as any).amount, 1500);
-  assert.equal((price(payroll(495), { quantity: 2 }) as any).amount, 1500);
-  assert.equal((price(payroll(495), { quantity: 3 }) as any).amount, 1995);
-});
-
-test("payroll: reproduces Bridget's £62.60 monthly payroll (10 employees at £5.95)", () => {
-  const p = price(payroll(595), { quantity: 10 });
-  assert.equal(p.status, 'priced');
-  assert.equal((p as any).amount, 6260);
+  assert.equal((price(payroll(495), { quantity: 3 }) as any).amount, 1500);
+  assert.equal((price(payroll(495), { quantity: 4 }) as any).amount, 1995);
+  assert.equal((price(payroll(495), { quantity: 10 }) as any).amount, 1500 + 7 * 495);
 });
 
 test('payroll: weekly runs are turned into a monthly figure', () => {
-  // 3 employees weekly: £19.95 a run × 52 ÷ 12 = £86.45
-  const p = price(payroll(495, 52), { quantity: 3 }) as any;
+  // 4 employees weekly: £19.95 a run × 52 ÷ 12 = £86.45
+  const p = price(payroll(495, 52), { quantity: 4 }) as any;
   assert.equal(p.perRun, 1995);
   assert.equal(p.amount, 8645);
 });

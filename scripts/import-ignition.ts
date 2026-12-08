@@ -39,8 +39,8 @@ const slugify = (s: string) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a
 function priceRule(s: IgnitionService, review: string[]): Rule {
   const p = s.price;
   if (s.name in RUNS_PER_YEAR) {
-    review.push('Payroll rule set from the wording: £15 per run covers two employees, then £4.95 per payslip (PROP-0025 used £5.95).');
-    return { kind: 'base_plus_per_unit', base: 1500, included_units: 2, rate: 495, unit: 'payslip', runs_per_year: RUNS_PER_YEAR[s.name] };
+    review.push('Confirmed by Sam 8 Dec 2026: £15 per pay period covers up to three payslips, then £4.95 per extra payslip. Library wording still says two.');
+    return { kind: 'base_plus_per_unit', base: 1500, included_units: 3, rate: 495, unit: 'payslip', runs_per_year: RUNS_PER_YEAR[s.name] };
   }
   if (!p || p.type === 'included' || s.billing_mode === 'included') return { kind: 'included' };
   if (p.type === 'range') {
