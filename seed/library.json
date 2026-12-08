@@ -1,0 +1,934 @@
+{
+  "categories": [
+    {
+      "id": "bookkeeping",
+      "name": "Bookkeeping",
+      "sort": 1
+    },
+    {
+      "id": "payroll",
+      "name": "Payroll",
+      "sort": 2
+    },
+    {
+      "id": "reporting-advice",
+      "name": "Reporting & advice",
+      "sort": 3
+    },
+    {
+      "id": "statutory-filings",
+      "name": "Statutory filings",
+      "sort": 4
+    },
+    {
+      "id": "setup-projects",
+      "name": "Setup & projects",
+      "sort": 5
+    },
+    {
+      "id": "software",
+      "name": "Software subscriptions",
+      "sort": 6
+    },
+    {
+      "id": "training",
+      "name": "Training",
+      "sort": 7
+    }
+  ],
+  "services": [
+    {
+      "slug": "accounting-software-xero",
+      "name": "Accounting software (Xero)",
+      "category": "software",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nhzuo3hj42oaaaiar6da",
+      "text": {
+        "opening": "Xero is where your books live.",
+        "intro": "<p>Your subscription runs through me, which means I manage the account, you get my partner pricing, and there's one less direct debit to keep track of. You can hold the subscription yourself instead if you'd prefer; it makes no difference to the work.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": "<h2>\n<span class=\"caps\">CLOUD</span> <span class=\"caps\">ACCOUNTING</span> <span class=\"caps\">SOFTWARE</span> – <span class=\"caps\">TERMS</span> &amp; <span class=\"caps\">CONDITIONS</span>\n</h2> <p>Software fees are payable on a monthly basis in accordance with our standard payment terms<br><br> Use of software may be suspended or withdrawn if payments are late or not made.</p> <hr>"
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 3900
+      },
+      "review": []
+    },
+    {
+      "slug": "accounts-setup-and-training",
+      "name": "Accounts setup and training",
+      "category": "setup-projects",
+      "billing": "one_off",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nhzuo3pj42oaaaiar62q",
+      "text": {
+        "opening": "When you sign up for Xero it hands you a ready-made set of categories for your costs and sales, built for a generic small business, not a café.",
+        "intro": "<p>&nbsp;</p><p>Left as it is, two things happen. In the short term you spend more Mondays than you'd like doing the bookkeeping and fixing what got coded wrong. In the long term, when you want to step back and hand things to a manager, you find you can't hold anyone to a budget because the numbers were never structured to show it. This is the setup I'd do for my own place: categories that fit how a hospitality business actually runs, every system feeding the next, and the routine coding automated so there's less to do day to day.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>I'll start with how the business actually runs: what you sell, how you're paid, who you buy from, who works for you. Then I build Xero around that, connect the bank, the till and Dext, set up the rules that code the regular transactions automatically, and we spend two hours together going through how to use it, recorded so you can come back to it.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Cost and sales categories structured for hospitality, so your reports show what matters</li><li>Xero connected to your bank, with rules for the regular transactions</li><li>Your till (Square or similar) feeding daily sales into Xero</li><li>Dext set up for receipts and supplier invoices</li><li>Payroll software connected so staff cost posts to the accounts automatically</li><li>Two hours of training with you or your team, recorded if you want it</li></ul>"
+          }
+        ],
+        "closing": "<p>Done once, usually within the first fortnight. A small backlog of transactions is included. A larger one, or moving historic data across from another system, I'll quote separately; see Clean up and catch up.</p>",
+        "terms": "<h2>\n<span class=\"caps\">SOFTWARE</span> <span class=\"caps\">SETUP</span> AN <span class=\"caps\">TRAINING</span> – <span class=\"caps\">TERMS</span> &amp; <span class=\"caps\">CONDITIONS</span>\n</h2> <p>Full software training will be supplied. The training time is limited to 2 hours training, remote support and advice unless otherwise agreed in written correspondence.</p> <p>If data transfer or integration with other software packages is required, please request this in the comments box and an updated proposal will be issued.<br><br> <br></p> <hr>"
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 29500
+      },
+      "review": []
+    },
+    {
+      "slug": "cash-flow-forecast-price-on-application",
+      "name": "Cash flow forecast (price on application)",
+      "category": "reporting-advice",
+      "billing": "on_completion",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nl26vj5w5rcqaoqanosa",
+      "text": {
+        "opening": "A rolling view of the cash coming in and going out, so the VAT bill, the rent and the quiet weeks never catch you out.",
+        "intro": "<p>Built from the live books and updated each period: what's due in, what's due out, what that leaves in the account week by week, and where it gets tight. Each company on its own and both together. We go through it when it's refreshed and adjust it as plans change.</p><p>Priced once we've agreed how far ahead you want to see and how often it should be refreshed.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": []
+    },
+    {
+      "slug": "catch-up-session",
+      "name": "Catch-up session",
+      "category": "reporting-advice",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nl25yznw5rcqawaamg4q",
+      "text": {
+        "opening": "Some things don't fit in an email, and a regular hour with the numbers in front of us is the quickest way to deal with them.",
+        "intro": "<p>A catch-up is an hour, by video or in person, booked at a rhythm that suits you: fortnightly while things are busy or being sorted out, monthly once they're settled. We go through whatever needs going through: the latest figures, cash for the next few weeks, a supplier problem, a decision you're weighing up, a question you've been meaning to ask. You leave with a short list of what I'm doing and what you're doing.</p>",
+        "sections": [
+          {
+            "heading": "What's included",
+            "html": "<ul><li>An hour of my time, with the books and reports open</li><li>A short note afterwards of what was agreed and who's doing what</li><li>Anything small that comes out of it, handled there and then</li></ul>"
+          }
+        ],
+        "closing": "<p>Priced per session. Anything bigger that comes out of a catch-up, like a forecast or a piece of modelling, is quoted separately.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "per_unit",
+        "rate": 10000,
+        "unit": "session"
+      },
+      "review": []
+    },
+    {
+      "slug": "clean-up-and-catch-up",
+      "name": "Clean up and catch up",
+      "category": "setup-projects",
+      "billing": "one_off",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nlwz6m3njh7aaaiaugnq",
+      "text": {
+        "opening": "Books fall behind for good reasons: you were opening, you were short-staffed, the receipts went in a drawer.",
+        "intro": "<p>&nbsp;</p><p>The trouble is that a backlog never gets smaller on its own, and once transactions are coded wrong or left unreconciled, every report built on top of them is wrong too. This is the job that gets you to a clean starting point, so that from here on the numbers can be trusted and the day-to-day bookkeeping is just the day-to-day.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Catching up means bringing the bookkeeping forward from wherever it stopped, so every transaction since is in Xero and reconciled to the bank. Cleaning up means fixing what's already there: miscoded costs, duplicate suppliers, VAT treated wrongly, balances that don't tie to statements. I'll look at the backlog first and tell you which it is and how big. A small one I'll fold into the setup. A big one I'll quote as a fixed price for the whole job before I start, so there's no hourly meter running.</p>"
+          },
+          {
+            "heading": "What you get",
+            "html": "<ul><li>Books reconciled to a date we agree</li><li>A short note on what I found and what I changed</li><li>A clean starting point for setup, bookkeeping or the year end</li></ul>"
+          }
+        ],
+        "closing": "<p>Year-end accounts, VAT returns and ongoing bookkeeping are each their own service.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": [
+        "£0 in Ignition, treated as price on application."
+      ]
+    },
+    {
+      "slug": "confirmation-statement",
+      "name": "Confirmation statement",
+      "category": "statutory-filings",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimfpj7ur4aqarqa5via",
+      "text": {
+        "opening": "Companies registered at Companies House are required to confirm that the public record is accurate and update any changes occurring in the last year.",
+        "intro": "<p>This includes things like registered address, who the directors and shareholders are, who controls the company. It's the director's responsibility, it's quick, and it's easy to forget. I'll check the record, correct anything that's changed, and file it on time.</p><p>My fee for preparing and filing the statement is included in your package. Companies House charges its own filing fee on top, which has to be paid at the point of filing. Rather than ask you for it in advance, I pay it when I file and recharge it to you at cost, so it will appear as a separate line on that month's invoice.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 9500
+      },
+      "review": []
+    },
+    {
+      "slug": "daily-bookkeeping-with-monthly-close",
+      "name": "Daily bookkeeping with monthly close",
+      "category": "bookkeeping",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimfqnbs3izqawiahlcq",
+      "text": {
+        "opening": "The books are the raw material for everything else: the VAT return, the monthly report, the year end, and every decision you make from the numbers.",
+        "intro": "<p>Kept up to date every working day, nothing piles up, the month closes quickly and what you see in Xero is what has actually happened. Left to catch up at month end, every report built on them is late, and every question about a transaction is harder to answer because nobody remembers. This is the service that takes the daily habit off you entirely.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Each working day I pick up what's come in: sales from the till, receipts and supplier invoices through Dext, the bank feed. I match, code and reconcile, so the bank balance in Xero agrees to the bank. Where an invoice or receipt is missing I chase the supplier, or you, and keep a note so nothing gets asked twice.</p><p>At month end I reconcile every bank and card account, agree each regular supplier's balance to their statement, chase anything that doesn't match, post accruals and prepayments, and hand over a trial balance ready for reporting. That close is what makes the management accounts possible on time.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Daily processing of sales, purchases, receipts and bank, reconciled to the bank</li><li>Chasing missing invoices and receipts with suppliers and with you</li><li>Keeping what you owe and what you're owed current</li><li>Month-end reconciliation of every bank and card account, and of regular suppliers to their statements</li><li>Accruals, prepayments and a trial balance ready for reporting</li></ul>"
+          },
+          {
+            "heading": "What sets the price",
+            "html": "<p>The price on this proposal is based on what you've told me about how the business runs. The base is a single site with one bank account, card payments through a till that feeds Xero, and a handful of regular suppliers. Each of the following adds work, and the price moves with them:</p><ul><li>A till that doesn't connect to Xero, so sales are posted by hand each month</li><li>Delivery platforms (Deliveroo, Uber Eats, Just Eat), each reconciled to its statement every week</li><li>Company credit cards or an expense platform such as Pleo, with receipts reviewed and cardholders chased</li><li>More than one bank account</li><li>A larger supplier list, or suppliers running separate accounts for separate sites or divisions</li></ul><p>I'll review the fit at the end of the third month. If the volume or complexity turns out to be materially more than we discussed, I'll show you where and we'll agree an adjustment. The terms for this service set that out. Done properly up front, it should be the exception.</p>"
+          }
+        ],
+        "closing": "<p>VAT returns, payroll and management reporting are each their own service.</p>",
+        "terms": "<h2>BOOKKEEPING – TERMS &amp; CONDITIONS</h2><p>The monthly fee is based on the volume and complexity of transactions described at the time of quoting: bank and card transactions, number of bank and card accounts, sales channels and delivery platforms, expense platforms, and the number of supplier accounts reconciled each month.</p><p>At the end of the third month of service we will review actual volumes against those quoted for. Where they are materially greater, we will set out the difference in writing and agree a revised monthly fee, effective from the following month. The fee may also be reviewed on any later material change to the business, such as a new site, sales channel, payment platform or bank account.</p><p>Timely bookkeeping depends on receipts and invoices reaching us through the agreed channel. Where records are repeatedly supplied late or outside that channel, we will raise it with you first; if it continues, the additional time will be charged separately after notice.</p>"
+      },
+      "price_rule": {
+        "kind": "range",
+        "min": 5000,
+        "max": 40000
+      },
+      "review": [
+        "Still a £50 to £400 range. Becomes a drivers rule once Sam sets the base and each driver amount."
+      ]
+    },
+    {
+      "slug": "director-and-psc-identity-verification",
+      "name": "Director and PSC identity verification",
+      "category": "statutory-filings",
+      "billing": "one_off",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nl2wfybqen4qaoyaiw4q",
+      "text": {
+        "opening": "Companies House now requires every director, and anyone with significant control over a company, to verify their identity.",
+        "intro": "<p>It's a legal requirement that sits with you as the director, it only has to be done once, and until it's done it can hold up your other filings. It's not difficult, but it has a few steps and a code that arrives by email at an inconvenient moment, so most people are glad to have someone walk them through it.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>I'll ask you for your identity documents, submit the verification check to Companies House on your behalf, and let you know when the code lands in your inbox. You send me the code, I enter it, and you're verified. If you're busy and the email gets buried, I'll chase you so it doesn't drift.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Collecting and checking your identity documents</li><li>Submitting the verification to Companies House</li><li>Entering the confirmation code once you've received it</li><li>Confirmation back to you that it's done</li></ul>"
+          }
+        ],
+        "closing": "<p>Priced per director or person with significant control. There's no Companies House fee for this.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "per_unit",
+        "rate": 2500,
+        "unit": "director"
+      },
+      "review": []
+    },
+    {
+      "slug": "fathom",
+      "name": "Fathom",
+      "category": "software",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nhzuo3hj42oaaaiar6ga",
+      "text": {
+        "opening": "Your monthly Fathom subscription for reporting, billed through me.",
+        "intro": "<p>Your monthly Fathom subscription for reporting, billed through me.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": "<h2><span class=\"caps\">REPORTING</span> <span class=\"caps\">SOFTWARE</span> – <span class=\"caps\">TERMS</span> &amp; <span class=\"caps\">CONDITIONS</span></h2> <p>Software fees are payable on a monthly basis in accordance with our standard payment terms<br><br> Use of software may be suspended or withdrawn if payments are late or not made.</p> <hr>"
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 2500
+      },
+      "review": [
+        "No bold opening sentence."
+      ]
+    },
+    {
+      "slug": "fortnightly-payroll",
+      "name": "Fortnightly payroll",
+      "category": "payroll",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimf5owvidqqa2aatnpq",
+      "text": {
+        "opening": "Once you employ people rather than pay freelancers, payroll becomes one of the few things in the business that has to be exactly right, every time.",
+        "intro": "<p>Tax codes, pensions, National Insurance and HMRC's real-time reporting all have to line up, and the person getting the payslip notices straight away if they don't. Done properly it stops being something you worry about: your team are paid correctly and on time, HMRC gets what it needs, and your staff cost lands in your accounts without you typing anything.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Everything runs through BrightPay, an online portal you can log into from any device. Each employee gets their own login to see their payslips.</p><p>Every fortnight I'll invite you to enter the hours worked. New starters are set up through a secure WhatsApp service, so there's no data entry on your side. You stay responsible for right to work checks and employment compliance.</p><p>Once the hours are in, I run the checks: tax code notices downloaded from HMRC, pension auto-enrolment eligibility assessed, tax and pension deductions calculated, and the employment allowance claimed against your employer's NIC. You then get a second look at the figures to sign off before anyone is paid.</p><p>After each run I post the payroll journals to Xero and send you a summary of who's being paid, how much, and when.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Payslips, RTI submissions and pension contributions every pay run</li><li>Journals posted to Xero so staff cost is in your accounts automatically</li><li>A monthly note of what you owe HMRC for PAYE and NIC, sent before the payment deadline</li><li>Statutory pay, such as sick and maternity pay, when it arises</li><li>Questions from you or your staff about pay, tax codes or pensions</li></ul>"
+          },
+          {
+            "heading": "Included when you start",
+            "html": "<p>If you're not yet registered as an employer, I'll set up the PAYE scheme with HMRC in your company's name. I'll also set up your workplace pension scheme and file the declaration of compliance with The Pensions Regulator.</p>"
+          },
+          {
+            "heading": "Pricing",
+            "html": "<p>£15 per pay run covers the first two employees, then £4.95 per payslip for each additional employee. The price on this proposal is worked out for your current headcount and adjusts if your team changes.</p>"
+          }
+        ],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "base_plus_per_unit",
+        "base": 1500,
+        "included_units": 2,
+        "rate": 495,
+        "unit": "payslip",
+        "runs_per_year": 26
+      },
+      "review": [
+        "Payroll rule set from the wording: £15 per run covers two employees, then £4.95 per payslip (PROP-0025 used £5.95)."
+      ]
+    },
+    {
+      "slug": "four-weekly-payroll",
+      "name": "Four-weekly payroll",
+      "category": "payroll",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimf6b6vidqqalaatm7a",
+      "text": {
+        "opening": "Once you employ people rather than pay freelancers, payroll becomes one of the few things in the business that has to be exactly right, every time.",
+        "intro": "<p>Tax codes, pensions, National Insurance and HMRC's real-time reporting all have to line up, and the person getting the payslip notices straight away if they don't. Done properly it stops being something you worry about: your team are paid correctly and on time, HMRC gets what it needs, and your staff cost lands in your accounts without you typing anything.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Everything runs through BrightPay, an online portal you can log into from any device. Each employee gets their own login to see their payslips.</p><p>Every four weeks I'll invite you to enter the hours worked. New starters are set up through a secure WhatsApp service, so there's no data entry on your side. You stay responsible for right to work checks and employment compliance.</p><p>Once the hours are in, I run the checks: tax code notices downloaded from HMRC, pension auto-enrolment eligibility assessed, tax and pension deductions calculated, and the employment allowance claimed against your employer's NIC. You then get a second look at the figures to sign off before anyone is paid.</p><p>After each run I post the payroll journals to Xero and send you a summary of who's being paid, how much, and when.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Payslips, RTI submissions and pension contributions every pay run</li><li>Journals posted to Xero so staff cost is in your accounts automatically</li><li>A monthly note of what you owe HMRC for PAYE and NIC, sent before the payment deadline</li><li>Statutory pay, such as sick and maternity pay, when it arises</li><li>Questions from you or your staff about pay, tax codes or pensions</li></ul>"
+          },
+          {
+            "heading": "Included when you start",
+            "html": "<p>If you're not yet registered as an employer, I'll set up the PAYE scheme with HMRC in your company's name. I'll also set up your workplace pension scheme and file the declaration of compliance with The Pensions Regulator.</p>"
+          },
+          {
+            "heading": "Pricing",
+            "html": "<p>£15 per pay run covers the first two employees, then £4.95 per payslip for each additional employee. The price on this proposal is worked out for your current headcount and adjusts if your team changes.</p>"
+          }
+        ],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "base_plus_per_unit",
+        "base": 1500,
+        "included_units": 2,
+        "rate": 495,
+        "unit": "payslip",
+        "runs_per_year": 13
+      },
+      "review": [
+        "Payroll rule set from the wording: £15 per run covers two employees, then £4.95 per payslip (PROP-0025 used £5.95)."
+      ]
+    },
+    {
+      "slug": "hmrc-inspections-and-enquiries",
+      "name": "HMRC inspections and enquiries",
+      "category": "reporting-advice",
+      "billing": "on_completion",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nl22zsor2ztqawiaviwq",
+      "text": {
+        "opening": "No monthly package includes dealing with an HMRC inspection or formal enquiry, because nobody can predict when one will arrive or how long it will take.",
+        "intro": "<p>Most businesses never get one. When one does arrive it's a letter asking for records, followed by questions, sometimes a visit, and it can run for months. It needs someone who knows your books and knows how HMRC works to handle it properly, and that's time that sits outside the routine of returns and filings. This applies to VAT, PAYE, corporation tax and personal tax alike.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>If a letter arrives, send it to me the same day. I'll tell you what HMRC is asking for and what it means, deal with them directly on your behalf, prepare the records and explanations they need, attend any meeting or visit, and negotiate the outcome, including interest and penalties, if there's anything to settle.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Correspondence and calls with HMRC on your behalf</li><li>Preparing the records and explanations they ask for</li><li>Attending inspections, visits and meetings</li><li>Negotiating any adjustments, interest and penalties</li></ul>"
+          }
+        ],
+        "closing": "<p>Charged for the time it takes, with an estimate agreed before I start and reviewed as it goes. If you'd rather not carry that risk, tax investigation insurance covers my fees for this work for a small monthly premium.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": []
+    },
+    {
+      "slug": "management-accounts",
+      "name": "Management accounts",
+      "category": "reporting-advice",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimfzsqhjiiaalaafmpq",
+      "text": {
+        "opening": "If your profit and loss jumps around from month to month and nobody can quite explain why, it's usually not the business, it's how the books are kept.",
+        "intro": "<p>A management report is the alternative: once a month, within fourteen days of the period end, a short pack built around your margins. Where did the money go between the till and the bottom line? If the business is falling short of what you planned, is it the food cost, the drink cost, the staff cost or the sales? And which one is worth your attention this month to get back on track?</p><p>The difference is in how it's built. A supplier who invoices in September for goods delivered in March, or a freelancer who bills a quarter late, gets put back in the month the cost actually belonged to, rather than landing wherever the payment happened to go out. Costs are categorised the same way every month, split where one bill covers two things, and the same routine is followed each time. That's what turns a lumpy P&amp;L into one you can read a trend from. The point isn't the report. It's the one or two things in it that need your attention this month rather than at the year end, and a conversation about what to do.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Once the month-end close is done I work through the usual checks before anything is reported: that every bank and card account is reconciled, that supplier and customer balances agree, that nothing is sitting in suspense, that VAT, payroll and pension liabilities tie to what's actually owed, and that stock, accruals and prepayments are stated sensibly. I adjust sales for promotions, comps and discounts so the margin you see is the real one. Then I build the report, write a short commentary on what's changed and why, and we have a call to go through it.</p><p>If you run the business on four-week periods rather than calendar months, the report follows your periods.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Profit and loss with gross margin, staff cost and net profit against your targets and against prior periods</li><li>Balance sheet and cash position, including what you owe HMRC and when</li><li>The hospitality numbers that matter: margin by sales category, staff cost as a share of sales, sales per head or per cover where the data allows</li><li>A short written commentary on what's changed and what to look at</li><li>A call each period to go through it</li><li>The pre-report checks above, so the figures can be relied on</li></ul><p>It depends on the bookkeeping being done to the same standard, which is why it comes with the daily bookkeeping service.&nbsp;</p>"
+          }
+        ],
+        "closing": "<p>Modelling or projections for a lender, landlord or investor are project work and quoted separately.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "minimum",
+        "from": 12500
+      },
+      "review": []
+    },
+    {
+      "slug": "management-accounts-by-site-or-division",
+      "name": "Management accounts by site or division",
+      "category": "reporting-advice",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nl25j3yslrlaaoyah6za",
+      "text": {
+        "opening": "You can't run a site you can't see, and you can't hand one to someone else unless there's a number they're accountable to.",
+        "intro": "<p>Once a business has more than one part, a second site, a kitchen and an events arm, two companies under the same ownership, a single profit and loss stops telling you much. The good site carries the weak one and nobody can say which is which. This is the report that shows each part on its own and all of them together, so you can see exactly how each is performing, make decisions site by site, and when you're ready to step back, give a manager a set of figures to be responsible for. The figures are what make delegation safe.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>The accuracy happens in the month, not at the end of it. Every cost and every sale is tagged to the site or division it belongs to as it goes in, invoices that cover more than one are split, and anything shared is allocated on a basis we agree up front and apply the same way every month.</p><p>Where the divisions are separate limited companies, the same routine includes the work between them: recharges for shared staff, rent or stock, intercompany journals, and a reconciliation each month so the balance owed between the companies agrees at both ends. It's part of the month-end close, not a separate job.</p><p>Then the report: a profit and loss for each site or company, a consolidated view across all of them, and a short commentary on what each one is telling you. We go through it together each period.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>A profit and loss for each site, division or company, with gross margin, staff cost and net profit against target and prior period</li><li>A consolidated profit and loss, balance sheet and cash position across the group</li><li>Allocation of shared costs on an agreed basis, applied consistently</li><li>Intercompany recharges and journals where there are separate companies, reconciled every month</li><li>The pre-report checks: bank and card accounts reconciled, supplier and customer balances agreed, nothing in suspense, VAT, payroll and pension liabilities tied out, accruals and prepayments stated sensibly</li><li>Sales adjusted for promotions, comps and discounts so margins are real</li><li>A short written commentary on each part and on the whole</li><li>A call each period to go through it</li></ul>"
+          }
+        ],
+        "closing": "<p>Delivered within fourteen days of the period end, monthly or four-weekly to match how you run the business. It depends on the bookkeeping being done to the same standard, which is why it comes with the daily bookkeeping service. The price reflects the number of sites, divisions or companies being reported on. Modelling or projections for a lender, landlord or investor are project work and quoted separately.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "minimum",
+        "from": 22500
+      },
+      "review": []
+    },
+    {
+      "slug": "monthly-payroll",
+      "name": "Monthly payroll",
+      "category": "payroll",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimf6h6vidqqalaatnaa",
+      "text": {
+        "opening": "Once you employ people rather than pay freelancers, payroll becomes one of the few things in the business that has to be exactly right, every time.",
+        "intro": "<p>Tax codes, pensions, National Insurance and HMRC's real-time reporting all have to line up, and the person getting the payslip notices straight away if they don't. Done properly it stops being something you worry about: your team are paid correctly and on time, HMRC gets what it needs, and your staff cost lands in your accounts without you typing anything.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Everything runs through BrightPay, an online portal you can log into from any device. Each employee gets their own login to see their payslips.</p><p>Every month I'll invite you to enter the hours worked. New starters are set up through a secure WhatsApp service, so there's no data entry on your side. You stay responsible for right to work checks and employment compliance.</p><p>Once the hours are in, I run the checks: tax code notices downloaded from HMRC, pension auto-enrolment eligibility assessed, tax and pension deductions calculated, and the employment allowance claimed against your employer's NIC. You then get a second look at the figures to sign off before anyone is paid.</p><p>After sign-off I post the payroll journals to Xero and send you a summary of who's being paid, how much, and when.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Payslips, RTI submissions and pension contributions every pay run</li><li>Journals posted to Xero so staff cost is in your accounts automatically</li><li>A monthly note of what you owe HMRC for PAYE and NIC, sent before the payment deadline</li><li>Statutory pay, such as sick and maternity pay, when it arises</li><li>Questions from you or your staff about pay, tax codes or pensions</li></ul>"
+          },
+          {
+            "heading": "Included when you start",
+            "html": "<p>If you're not yet registered as an employer, I'll set up the PAYE scheme with HMRC in your company's name. I'll also set up your workplace pension scheme and file the declaration of compliance with The Pensions Regulator.</p>"
+          },
+          {
+            "heading": "Pricing",
+            "html": "<p>£15 per pay run covers the first two employees, then £4.95 per payslip for each additional employee. The price on this proposal is worked out for your current headcount and adjusts if your team changes.</p>"
+          }
+        ],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "base_plus_per_unit",
+        "base": 1500,
+        "included_units": 2,
+        "rate": 495,
+        "unit": "payslip",
+        "runs_per_year": 12
+      },
+      "review": [
+        "Payroll rule set from the wording: £15 per run covers two employees, then £4.95 per payslip (PROP-0025 used £5.95)."
+      ]
+    },
+    {
+      "slug": "payment-runs-suppliers-and-staff-price-on-application",
+      "name": "Payment runs: suppliers and staff (price on application)",
+      "category": "bookkeeping",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nl26vdksmwpqa2abah3a",
+      "text": {
+        "opening": "I prepare the payment runs, you approve them, the money goes out on time.",
+        "intro": "<p>Each run I pull together what's due to suppliers from the ledger, check it against statements and what's already been paid, and put the run in front of you to approve. Payroll goes the same way once the figures are signed off. Nothing leaves the account without your say so, and you get a note of what was paid and what's still outstanding.</p><p>Priced once we've agreed how often the runs go out and how you want approvals to work.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": []
+    },
+    {
+      "slug": "pension-scheme-setup-and-declaration-of-compliance",
+      "name": "Pension scheme setup and declaration of compliance",
+      "category": "payroll",
+      "billing": "one_off",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimf6qm6megqawiau6xq",
+      "text": {
+        "opening": "When you take on your first employee you have to set up a workplace pension and tell The Pensions Regulator you've done it.",
+        "intro": "<p>When you take on your first employee you have to set up a workplace pension and tell The Pensions Regulator you've done it.</p><p><strong>What's included:</strong> choosing and setting up a scheme (usually Nest), assessing each employee for eligibility, enrolling them, the statutory letters to staff, and filing the declaration of compliance with The Pensions Regulator within the deadline.</p><p><strong>What's not included:</strong> ongoing contributions and re-enrolment, which run through the payroll service.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": [
+        "£0 in Ignition, treated as price on application.",
+        "No bold opening sentence."
+      ]
+    },
+    {
+      "slug": "project-work",
+      "name": "Project work",
+      "category": "setup-projects",
+      "billing": "on_completion",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nlwz6m3njh7aaaiaugpq",
+      "text": {
+        "opening": "Work that sits outside the monthly package because the numbers are for someone else to see, or the job has a start and an end.",
+        "intro": "<p>Work that sits outside the monthly package because the numbers are for someone else to see, or the job has a start and an end. Examples: modelling a new venture or second site, projections for a loan application, a valuation for a shareholder change, cleaning up a prior year's accounts.</p><p>I'll scope it with you first and quote a fixed price before starting.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "range",
+        "min": 50000,
+        "max": 500000
+      },
+      "review": [
+        "No bold opening sentence."
+      ]
+    },
+    {
+      "slug": "quarterly-vat-returns",
+      "name": "Quarterly VAT returns",
+      "category": "statutory-filings",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimf64ty5xraanyaarka",
+      "text": {
+        "opening": "Crossing the VAT threshold is the moment a café's numbers change shape.",
+        "intro": "<p>A fifth of what the customer pays is no longer yours, but you can claim back the VAT on most of what you buy, and the gap between the two is what you owe HMRC every quarter. For small independents that usually works out at between 11% and 15% of your net sales. Whether it's nearer 11 or nearer 15 depends on things most owners are never told: what you claimed on the fit-out, how the till is set up, and how your menu is treated. Getting the return right matters twice over: pay too little and HMRC charges interest and penalties; claim too little and you've given money away. Getting the timing right matters too, because the return and the payment are both due five weeks after the quarter ends, and the money has to be there.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Because I keep the books, VAT is handled as the transactions go in rather than fixed afterwards. Every quarter, once the books are reconciled to the period end, I review the quarter for VAT treatment, prepare the return, file it through Making Tax Digital and tell you what to pay and by when.</p><p>Before you register, and again whenever the business changes, I'll advise on the things that make the biggest difference:</p><ul><li>When to register, so your first VAT period starts as late as the rules allow</li><li>What you can reclaim on fit-out and equipment bought before registration, and what doesn't qualify</li><li>Setting up your till so every product carries the right VAT rate from day one</li><li>How the rules apply to your menu: eat-in against takeaway, hot against cold, and the grey areas like cakes, pastries and iced coffee</li></ul>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Registration at the right time, and the pre-registration reclaim</li><li>Four returns a year, reviewed, prepared and filed through Making Tax Digital</li><li>A note each quarter of what you owe and the payment date</li><li>Advice on till setup and menu treatment, whenever the menu or the business changes</li><li>Routine questions from HMRC about a return</li></ul>"
+          }
+        ],
+        "closing": "<p>Not included: handling a VAT inspection or formal enquiry. That's a separate service, quoted when it arises, or covered by tax investigation insurance if you take it.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": [
+        "£0 in Ignition, treated as price on application."
+      ]
+    },
+    {
+      "slug": "quarterly-vat-returns-already-registered",
+      "name": "Quarterly VAT returns (already registered)",
+      "category": "statutory-filings",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nl225a7652fqa2aaleqa",
+      "text": {
+        "opening": "You know the pattern by now: a quarter of trading, then a VAT bill that still manages to be a surprise, and sometimes bigger than what's in the account.",
+        "intro": "<p>Two things fix that. The first is knowing the number as the quarter goes, not five weeks after it ends, so the cash is there when the payment date comes. The second is making sure the number is as small as it should be. Over a few years, menus change, suppliers change, and products get keyed into the till by whoever was on shift. Rates drift. Something that should be zero-rated gets charged at 20%, or the other way round, and nobody notices because the return still balances. VAT is the one tax where getting it wrong quietly costs you margin every day rather than once a year.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Every quarter, once the books are reconciled to the period end, I review the quarter's transactions for VAT treatment, prepare the return, file it through Making Tax Digital and tell you what to pay and by when. If I keep your books, the treatment is handled as transactions go in. If you keep them, I'll send you a short list of what to correct before I file, and I won't change anything myself.</p><p>In the first quarter I'll also look back over how VAT has been treated to date: the till, the menu, the supplier coding and the scheme you're on. Where something has drifted I'll put it right going forward, and where there's a reclaim worth making I'll make it.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Four returns a year, reviewed, prepared and filed through Making Tax Digital</li><li>A running view of what the quarter's bill is shaping up to be, and a note of the final figure and payment date</li><li>A first-quarter review of past treatment, with corrections and reclaims where they're worth making</li><li>Advice on till setup and menu treatment whenever the menu or the business changes, including new sites, delivery platforms, catering or wholesale</li><li>Routine questions from HMRC about a return</li></ul>"
+          }
+        ],
+        "closing": "<p>Not included: handling a VAT inspection or formal enquiry. That's a separate service, quoted when it arises, or covered by tax investigation insurance if you take it.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": [
+        "£0 in Ignition, treated as price on application."
+      ]
+    },
+    {
+      "slug": "receipt-capture-dext",
+      "name": "Receipt capture (Dext)",
+      "category": "software",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nhzuo3hj42oaaaiar6eq",
+      "text": {
+        "opening": "Dext is how receipts and supplier invoices get into Xero without typing.",
+        "intro": "<p>Photograph a receipt on your phone or have suppliers email invoices to your Dext address, and it reads them, codes them and pushes them through. It's optional: Xero has its own built-in capture which does the basics. I recommend Dext because it's more accurate and saves time every week, but either works, and the subscription runs through me either way if you want it.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": "<h2><span class=\"caps\">RECEIPTS</span> <span class=\"caps\">AND</span> <span class=\"caps\">INVOICES</span> <span class=\"caps\">PROCESSING</span> <span class=\"caps\">SOFTWARE</span> – <span class=\"caps\">TERMS</span> &amp; <span class=\"caps\">CONDITIONS</span></h2> <p>Software fees are payable on a monthly basis in accordance with our standard payment terms<br><br> Use of software may be suspended or withdrawn if payments are late or not made.</p> <hr>"
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 1200
+      },
+      "review": []
+    },
+    {
+      "slug": "self-assessment-tax-return-additional-income",
+      "name": "Self assessment tax return (additional income)",
+      "category": null,
+      "billing": "on_completion",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nl2mhhgy2hiaavia6v5q",
+      "text": {
+        "opening": "A personal tax return gets more involved once there's income beyond your salary and dividends: rental property, a second business, trusts, foreign income, capital gains from selling something.",
+        "intro": "<p>Each of those has its own rules and its own reliefs, and getting them right is where the money is.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>We'll start with a conversation about everything that came in during the year and where the records are. I'll gather what's needed, prepare the computations for each source of income, claim the reliefs that apply, and send you the return to approve before filing. You'll know what's due and when with time to plan for it.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>All sources of income reported and the tax on each worked out correctly</li><li>Reliefs and allowances claimed, including on property and capital gains</li><li>Your return approved by you and filed with HMRC before 31 January</li><li>A note of what you owe and when, including payments on account</li></ul>"
+          }
+        ],
+        "closing": "<p>Priced per return, agreed once I know what's involved.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": [
+        "No category in Ignition. Possibly a legacy duplicate.",
+        "£0 in Ignition, treated as price on application."
+      ]
+    },
+    {
+      "slug": "self-assessment-tax-return-director",
+      "name": "Self assessment tax return (director)",
+      "category": "statutory-filings",
+      "billing": "included",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimf7uxcwo7qasiaemyq",
+      "text": {
+        "opening": "If you take a salary and dividends from your own company, you have to file a personal tax return every year, even if there's nothing extra to pay.",
+        "intro": "<p>For most owner-directors it's simple and I include it in the package: the figures come straight from the payroll and the company accounts, so there's very little for you to do.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>After the tax year ends on 5 April I'll pull your salary and dividends from the company records, ask you about anything else (bank interest, say, or a bit of employment income from before you started), prepare the return and send it to you to approve. Once you've approved it I file it with HMRC and tell you what, if anything, is due by 31 January.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Registration for self assessment if this is your first year</li><li>Your return prepared, approved by you and filed with HMRC</li><li>A note of what you owe and when, including payments on account if they apply</li></ul>"
+          }
+        ],
+        "closing": "<p>Priced per director. If your affairs include rental property, trusts, foreign income or other sources that need more work, that's the separate self assessment service for additional income.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "included"
+      },
+      "review": []
+    },
+    {
+      "slug": "software-subscription-services-cloud-accounting-software-subscription",
+      "name": "Software subscription services - Cloud Accounting Software Subscription",
+      "category": null,
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimgauyhjiiaanyafqjq",
+      "text": {
+        "opening": "",
+        "intro": "",
+        "sections": [],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 2500
+      },
+      "review": [
+        "No category in Ignition. Possibly a legacy duplicate."
+      ]
+    },
+    {
+      "slug": "software-training",
+      "name": "Software training",
+      "category": "training",
+      "billing": "one_off",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nhzuo3pj42oaaaiar64a",
+      "text": {
+        "opening": "Two hours of training on your accounting software with you or your team, with notes to keep, recorded if you want it.",
+        "intro": "<p>Two hours of training on your accounting software with you or your team, with notes to keep, recorded if you want it. Extra hours or integration work quoted separately.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": "<h2><span class=\"caps\">SOFTWARE</span> <span class=\"caps\">TRAINING</span> – <span class=\"caps\">TERMS</span> &amp; <span class=\"caps\">CONDITIONS</span></h2> <p>Full software training will be supplied. The training time is limited to 2 hours training, remote support and advice unless otherwise agreed in written correspondence.</p> <p>If data transfer or integration with other software packages is required, please request this in the comments box and an updated proposal will be issued.<br><br> <br></p> <hr>"
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 30000
+      },
+      "review": [
+        "No bold opening sentence."
+      ]
+    },
+    {
+      "slug": "statutory-annual-accounts-and-corporation-tax-return",
+      "name": "Statutory annual accounts and corporation tax return",
+      "category": "statutory-filings",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimf72p6oytaalaaygza",
+      "text": {
+        "opening": "Every limited company has to file accounts at Companies House and a corporation tax return with HMRC once a year, and as the director that responsibility sits with you.",
+        "intro": "<p>Done well, it's more than a legal box ticked. It's the one time a year you get a clear, settled picture of what the business actually made, what it owns and owes, and what tax is due, with time to plan for it rather than be surprised by it.</p><p>In between, I'm the eye in the sky. You run the shop and keep the books; I keep an eye on what's coming, whether that's a VAT threshold, a filing date or a tax bill, and I'm on the end of the phone when something comes up that you're not sure about.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Once your year end passes and the books are reconciled, I prepare the accounts and the tax computation from Xero. Before anything goes to Companies House or HMRC, we sit down for 90 minutes and go through them together, so you understand what the year says, where the money went, and what you'll owe and when. Then I file both, and you get copies for your records.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Your annual statutory accounts, prepared and filed at Companies House in the reduced form your company qualifies for</li><li>Your corporation tax computation and CT600, filed with HMRC</li><li>Every allowance and relief you're entitled to, so you don't pay more than you need to</li><li>A 90-minute review meeting before filing</li><li>Questions answered through the year by phone, email or WhatsApp</li></ul>"
+          }
+        ],
+        "closing": "<p>This assumes your books are kept up to date and reconciled in Xero. If they need tidying first, that's a separate job and I'll quote it before starting.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 14500
+      },
+      "review": []
+    },
+    {
+      "slug": "tax-investigation-insurance",
+      "name": "Tax investigation insurance",
+      "category": "reporting-advice",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimfnprsrhnqanyapbka",
+      "text": {
+        "opening": "If HMRC opens an enquiry, this covers my fees for dealing with it, up to £100,000.",
+        "intro": "<p>If HMRC opens an enquiry, this covers my fees for dealing with it, up to £100,000.</p><p><strong>Covered:</strong> tax enquiries, PAYE, NIC and VAT compliance visits, business records checks, minimum wage enquiries, status disputes, attending meetings with HMRC, and appeals to tribunal.</p><p><strong>Not covered:</strong> routine compliance work, any tax, penalties or interest that turn out to be due, criminal or serious fraud cases, and enquiries that were already open before you took the cover.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 1300
+      },
+      "review": [
+        "No bold opening sentence."
+      ]
+    },
+    {
+      "slug": "tax-planning-and-guidance",
+      "name": "Tax planning and guidance",
+      "category": "reporting-advice",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nhzuo3hj42oaaaiar6ja",
+      "text": {
+        "opening": "Ongoing tax advice through the year, so decisions get made with the tax in mind rather than discovered afterwards.",
+        "intro": "<p>Ongoing tax advice through the year, so decisions get made with the tax in mind rather than discovered afterwards.</p><p><strong>What's included:</strong> a review of your current position, making sure money is being set aside for the tax bills before they land, advice on timing of purchases and dividends, keeping an eye on whether your structure still makes sense, and written notes on anything I recommend.</p><p><strong>What's not included:</strong> filing, which is covered by the statutory filings services, and advice on personal matters outside the business.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": "<h2><span class=\"caps\">TAX</span> <span class=\"caps\">PLANNING</span> &amp; <span class=\"caps\">ADVISE</span> <span class=\"caps\">MEETINGS</span> – <span class=\"caps\">TERMS</span> &amp; <span class=\"caps\">CONDITIONS</span></h2> <p>This schedule should be read in conjunction with the engagement letter and the standard terms and conditions.<br><br> <br></p> <h4>Limitation of liabilities and Changes in the law</h4> <ol> <li>We will not accept responsibility if you act on advice given by us on an earlier occasion without first confirming with us that the advice is still valid in the light of any change in the law or your circumstances.<br><br> <br></li> </ol> <ol> <li>We will accept no liability for losses arising from changes in the law or the interpretation thereof that are first published after the date on which the advice is given<br><br> <br></li> </ol> <hr>"
+      },
+      "price_rule": {
+        "kind": "fixed",
+        "amount": 4000
+      },
+      "review": [
+        "No bold opening sentence."
+      ]
+    },
+    {
+      "slug": "vat-returns-and-advice-you-keep-the-books",
+      "name": "VAT returns and advice (you keep the books)",
+      "category": "statutory-filings",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nl22zngr2ztqalaavn2a",
+      "text": {
+        "opening": "VAT is where a café's numbers change shape, and it's also where the rules are least obvious.",
+        "intro": "<p>A fifth of what the customer pays is no longer yours, but you can claim back the VAT on most of what you buy, and the gap between the two is what you owe HMRC every quarter. For small independents that usually works out at between 11% and 15% of net sales. Whether it's nearer 11 or nearer 15 depends on things most owners are never told: what you claimed on the fit-out, how the till is set up, and how your menu is treated.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>You keep the books, and I don't change them. My job is to make sure they're right for VAT before anything is filed, and to tell you what to fix and why. Each quarter I review the transactions for VAT treatment and send you a short list of what needs correcting. Once that's done I prepare the return, file it through Making Tax Digital and tell you what to pay and by when.</p><p>Before you register, and again whenever the business changes, I'll advise on the things that make the biggest difference:</p><ul><li>When to register, so your first VAT period starts as late as the rules allow</li><li>What you can reclaim on fit-out and equipment bought before registration, and what doesn't qualify</li><li>Setting up your till so every product carries the right VAT rate from day one</li><li>How the rules apply to your menu: eat-in against takeaway, hot against cold, and the grey areas like cakes, pastries and iced coffee</li></ul>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Registration at the right time, and the pre-registration reclaim</li><li>A quarterly review of your bookkeeping for VAT treatment, with a note of what to correct</li><li>Four returns a year, prepared and filed through Making Tax Digital once the corrections are in</li><li>A note each quarter of what you owe and the payment date</li><li>Advice on till setup and menu treatment, whenever the menu or the business changes</li><li>Routine questions from HMRC about a return</li></ul>"
+          }
+        ],
+        "closing": "<p>Not included: handling a VAT inspection or formal enquiry. That's a separate service, quoted when it arises, or covered by tax investigation insurance if you take it.</p>",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": [
+        "£0 in Ignition, treated as price on application."
+      ]
+    },
+    {
+      "slug": "weekly-flash-report",
+      "name": "Weekly flash report",
+      "category": "reporting-advice",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimf7iaj55naawia4xya",
+      "text": {
+        "opening": "A one-page summary every week of the numbers that move fastest in hospitality: sales, gross margin, staff cost and cash.",
+        "intro": "<p>A one-page summary every week of the numbers that move fastest in hospitality: sales, gross margin, staff cost and cash.</p><p><strong>What's included:</strong> the week's figures against target and against the same week last period, anything unusual flagged, delivered by an agreed day each week.</p><p>For businesses that are growing fast, running tight on cash, or running several sites. Needs daily bookkeeping to be in place.</p>",
+        "sections": [],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "on_application"
+      },
+      "review": [
+        "£0 in Ignition, treated as price on application.",
+        "No bold opening sentence."
+      ]
+    },
+    {
+      "slug": "weekly-payroll",
+      "name": "Weekly payroll",
+      "category": "payroll",
+      "billing": "monthly",
+      "vat_rate": 0.2,
+      "active": true,
+      "ignition_slug": "svc_nimf5eu6megqawiau33q",
+      "text": {
+        "opening": "Once you employ people rather than pay freelancers, payroll becomes one of the few things in the business that has to be exactly right, every time.",
+        "intro": "<p>Tax codes, pensions, National Insurance and HMRC's real-time reporting all have to line up, and the person getting the payslip notices straight away if they don't. Done properly it stops being something you worry about: your team are paid correctly and on time, HMRC gets what it needs, and your staff cost lands in your accounts without you typing anything.</p>",
+        "sections": [
+          {
+            "heading": "How we work",
+            "html": "<p>Everything runs through BrightPay, an online portal you can log into from any device. Each employee gets their own login to see their payslips.</p><p>Every week I'll invite you to enter the hours worked. New starters are set up through a secure WhatsApp service, so there's no data entry on your side. You stay responsible for right to work checks and employment compliance.</p><p>Once the hours are in, I run the checks: tax code notices downloaded from HMRC, pension auto-enrolment eligibility assessed, tax and pension deductions calculated, and the employment allowance claimed against your employer's NIC. You then get a second look at the figures to sign off before anyone is paid.</p><p>After each run I post the payroll journals to Xero and send you a summary of who's being paid, how much, and when.</p>"
+          },
+          {
+            "heading": "What's included",
+            "html": "<ul><li>Payslips, RTI submissions and pension contributions every pay run</li><li>Journals posted to Xero so staff cost is in your accounts automatically</li><li>A monthly note of what you owe HMRC for PAYE and NIC, sent before the payment deadline</li><li>Statutory pay, such as sick and maternity pay, when it arises</li><li>Questions from you or your staff about pay, tax codes or pensions</li></ul>"
+          },
+          {
+            "heading": "Included when you start",
+            "html": "<p>If you're not yet registered as an employer, I'll set up the PAYE scheme with HMRC in your company's name. I'll also set up your workplace pension scheme and file the declaration of compliance with The Pensions Regulator.</p>"
+          },
+          {
+            "heading": "Pricing",
+            "html": "<p>£15 per pay run covers the first two employees, then £4.95 per payslip for each additional employee. The price on this proposal is worked out for your current headcount and adjusts if your team changes.</p>"
+          }
+        ],
+        "closing": "",
+        "terms": ""
+      },
+      "price_rule": {
+        "kind": "base_plus_per_unit",
+        "base": 1500,
+        "included_units": 2,
+        "rate": 495,
+        "unit": "payslip",
+        "runs_per_year": 52
+      },
+      "review": [
+        "Payroll rule set from the wording: £15 per run covers two employees, then £4.95 per payslip (PROP-0025 used £5.95)."
+      ]
+    }
+  ]
+}

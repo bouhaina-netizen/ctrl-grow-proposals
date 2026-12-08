@@ -1,0 +1,13 @@
+{
+  "name": "ctrl-grow-proposals",
+  "private": true,
+  "type": "module",
+  "description": "Ctrl Grow proposals app: service library, pricing rules and proposals",
+  "scripts": {
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts",
+    "import:ignition": "node --experimental-strip-types --no-warnings scripts/import-ignition.ts seed/ignition-services-2026-12-08.json seed/library.json",
+    "lint:library": "node --experimental-strip-types --no-warnings scripts/lint-library.ts seed/library.json",
+    "seed:sql": "node --experimental-strip-types --no-warnings scripts/seed-sql.ts seed/library.json supabase/seed.sql"
+  },
+  "engines": { "node": ">=22.6" }
+}
